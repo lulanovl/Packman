@@ -1,0 +1,4 @@
+[
+  {"name": "karimova", "repo": "https://github.com/<student-username>/pacman-karimova.git", "branch": "main"},
+  {"name": "ivanov",   "repo": "https://github.com/<student-username>/pacman-ivanov.git",   "branch": "main"}
+]

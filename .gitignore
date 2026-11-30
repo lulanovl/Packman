@@ -1,0 +1,15 @@
+# --- instructor-only: never push to the public leaderboard repo ---
+/Submission/
+/league_platform/agents/
+/league_platform/private/
+/league_platform/results/submissions.json
+/instructor/boards_hidden/
+/instructor/reference_agent.py
+/instructor/students.json
+/instructor/private_repos/
+/instructor/league_out/
+
+# --- OS / cache ---
+.DS_Store
+__pycache__/
+*.pyc
